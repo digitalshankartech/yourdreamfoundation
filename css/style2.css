@@ -1,0 +1,201 @@
+.hero-header {
+    background: linear-gradient(rgba(9, 30, 62, .85), rgba(9, 30, 62, .85)), url(../images/about1.jpg) center center no-repeat;
+    background-size: cover;
+}
+
+.bg-appointment {
+     background: linear-gradient(rgba(9, 30, 62, .85), rgba(9, 30, 62, .85)), url(../images/about1.jpg) center center no-repeat;
+     background-size: cover;
+}
+
+/* CSS for the Play Button */
+.btn-play {
+width: 80px;
+height: 80px;
+background-color: rgba(255, 255, 255, 0.3); /* Semi-transparent background */
+border: 2px solid white; /* White border */
+border-radius: 50%; /* Make it circular */
+display: flex;
+justify-content: center;
+align-items: center;
+color: white;
+font-size: 2rem; /* Icon size */
+transition: all 0.3s ease; /* Smooth transition for hover effect */
+}
+
+.btn-play i {
+font-size: 2rem; /* Adjust play icon size */
+}
+
+.btn-play:hover {
+background-color: rgba(255, 255, 255, 0.6); /* Lighter background on hover */
+transform: scale(1.1); /* Slight zoom effect */
+color: #f8f9fa; /* Lighter color on hover */
+}
+
+.video {
+position: relative;
+overflow: hidden;
+}
+
+.video img {
+width: 100%;
+height: auto;
+}
+
+/* Video Scroll Section CSS */
+.video-scroll-wrapper {
+    overflow-x: auto; /* Enable horizontal scroll */
+    white-space: nowrap; /* Prevent line breaks */
+}
+
+.video-scroll {
+    display: flex;
+    flex-wrap: nowrap; /* Disable wrapping */
+    gap: 1rem; /* Spacing between video items */
+}
+
+.video-scroll .video {
+    flex: 0 0 auto; /* Prevent videos from shrinking */
+    width: 400px; /* Set the width of each video item */
+    border-radius: 10px;
+}
+
+/* Hide scrollbar but allow scrolling */
+.video-scroll-wrapper::-webkit-scrollbar {
+    display: none;
+}
+
+.video-scroll-wrapper {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+/* Scroll buttons */
+.scroll-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 2rem;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.scroll-left {
+    left: 0;
+}
+
+.scroll-right {
+    right: 0;
+}
+
+.scroll-btn:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Adjust video item width for smaller screens */
+@media (max-width: 768px) {
+    .video-scroll .video {
+        width: 400px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .video-scroll {
+        display: flex;
+        flex-wrap: nowrap; /* Disable wrapping */
+        gap: 18rem; /* Spacing between video items */
+    }
+    }
+
+.story{
+    background-color: rgb(193, 249, 249);
+}
+
+.navbar-campaigns{
+    list-style-type:none;
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(119, 138, 224);
+    
+}
+
+.navbar-campaigns >.campaigns-item{
+    font-size: larger;
+    text-align: center;
+    font-weight: 500;
+    
+    
+}
+
+.navbar-campaigns .campaigns-item > .nav-link{
+    color: black;
+    padding: 25px;
+}
+
+.navbar-campaigns .campaigns-item > .nav-link:hover{
+    background-color: rgba(9, 30, 62, .85);
+    color: white;
+    font-weight: 500;
+    border-radius: 10px;
+}
+
+.navbar-campaigns .campaigns-item > .active{
+    background-color: rgba(9, 30, 62, .85);
+    color: white;
+    font-weight: 500;
+    
+}
+
+ /* Mobile responsiveness */
+ @media (max-width: 767px) {
+    .navbar-campaigns {
+        display: flex;
+    justify-content: space-around;
+        font-size: 10px;
+        font-weight: 500;
+
+    }
+    
+}
+
+.card-box {
+      position: relative;
+      width: 100%;
+    }
+
+    .card-img-top {
+      width: 100%;
+      height: 200px; /* You can adjust this value based on your preferred height */
+      object-fit: cover; /* This ensures the image covers the card without stretching */
+    }
+
+    .middle {
+      transition: .5s ease;
+      opacity: 0;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      -ms-transform: translate(-50%, -50%);
+    }
+
+    .card-box:hover .card-img-top {
+      opacity: 0.3;
+    }
+
+    .card-box:hover .middle {
+      opacity: 1;
+    }
+
+    .text {
+      background-color: #4CAF50;
+      color: white;
+      font-size: 16px;
+      padding: 16px 32px;
+    }

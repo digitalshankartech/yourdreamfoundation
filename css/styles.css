@@ -1,0 +1,197 @@
+.hero-section {
+    background-image: url('..\images\about1.jpg');
+    background-size: cover;
+    padding: 100px 0;
+    text-align: center;
+    color: rgb(19, 16, 16);
+    
+}
+
+.programs h2 {
+    margin-bottom: 30px;
+}
+
+.footer {
+    background-color: #333;
+}
+
+
+/* volunteer icon */
+#btn-volunteer-form{
+    position:fixed;
+    writing-mode: vertical-rl;
+    bottom:200px;
+    right:5px;
+    width:35px;
+    height:165px;
+    z-index:1000;
+    text-align:center;
+    padding-right:-10px;
+    /*background-color:white;*/
+    /*color:blue;*/
+    /*text-orientation: upright;*/
+    cursor: pointer;
+    animation: jump 1s infinite;
+}
+
+/* WhatsApp Icon */
+.whatsapp-icon {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    z-index: 1000;
+    cursor: pointer;
+    animation: jump 1s infinite;
+}
+
+.whatsapp-icon img {
+    width: 100%;
+    height: auto;
+}
+
+/* Jumping Animation */
+@keyframes jump {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+
+/*** Hero Header ***/
+.hero-header {
+    background: linear-gradient(rgba(15, 23, 43, .9), rgba(15, 23, 43, .9)), url(../img/bg-hero.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.hero-header img {
+    animation: imgRotate 50s linear infinite;
+}
+
+@keyframes imgRotate { 
+    100% { 
+        transform: rotate(360deg); 
+    } 
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    color: rgba(255, 255, 255, .5);
+}
+
+
+.programs{
+    background-color: azure;
+}
+
+.programs .box1{
+    background-color:rgb(149, 153, 219) ;
+    margin-bottom:10px;
+  }
+
+  .programs .box2{
+    background-color:rgb(226, 230, 230) ;
+    margin-bottom:10px;
+  }
+
+  .programs .box3{
+    background-color: rgb(245, 179, 230) ;
+    margin-bottom:10px;
+  }
+
+  .programs .box4{
+    background-color:rgb(245, 179, 179) ;
+    margin-bottom:10px;
+  }
+
+  .programs .box5{
+    background-color:rgb(215, 179, 245) ;
+    margin-bottom:10px;
+  }
+
+  .programs .box6{
+    background-color:rgb(212, 245, 179) ;
+    margin-bottom:10px;
+  }
+
+  .programs .box7{
+    background-color:rgb(181, 245, 179) ;
+    margin-bottom:10px;
+  }
+
+  .programs .box8{
+    background-color:rgb(141, 167, 101) ;
+    margin-bottom:10px;
+  }
+  
+   /* Remove text underline for links */
+        .programs a {
+            text-decoration: none;
+            color:black;
+        }
+
+        /* Adjust image styles */
+        .programs .serv-img img{
+            float: right;
+            width: 160px;
+            height: 105px;
+            border-top-left-radius: 50px;
+            border-bottom-left-radius: 50px;
+            margin-right: -10px;
+        }
+
+        .programs .serv{
+            float: left;
+        }
+        
+        @media screen and (max-width: 600px) {
+  .programs .serv-img img{
+      width: 50rem;
+      /*border: 2px solid red;*/
+  }
+  .serv h3{
+      font-size: 20px;
+  }
+  .serv p{
+    font-size: 14px;
+}
+    .programs .box3, .box4, .box7, .box8 .serv h3{
+        font-size: 18px;
+    }
+    
+    .programs .box3, .box4, .box7, .box8 .serv p{
+        font-size: 13px;
+    }
+} 
+
+ /*** Team ***/
+.team-item {
+  box-shadow: 0 0 45px rgba(0, 0, 0, .08);
+  height: calc(100% - 38px);
+  transition: .5s;
+}
+
+.team-item img {
+  transition: .5s;
+}
+
+.team-item:hover img {
+  transform: scale(1.1);
+}
+
+.team-item:hover {
+  height: 100%;
+}
+
+.team-item .btn {
+  border-radius: 38px 38px 0 0;
+}
